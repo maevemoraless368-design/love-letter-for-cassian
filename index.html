@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Surat untukmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Lora&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Pemutar musik: satu untuk seluruh website -->
+  <audio id="lagu" src="assets/audio/lagu.mp3" loop preload="auto"></audio>
+  <button class="tombol-musik" id="tombolMusik" aria-label="Putar atau jeda musik">▶</button>
+
+  <!-- LAYAR 1: Happy New Year + amplop -->
+  <div class="layar aktif" id="layar-awal">
+    <section class="hero">
+      <div class="hero-isi">
+        <p class="tahun">2027</p>
+        <h1>Happy New Year</h1>
+        <p class="ucapan">my favorite person. thank you for being one of the lovely parts of my year. i hope the coming year brings you peace in places where you've felt tired, happiness in unexpected moments, and reasons to keep believing in yourself. whatever this year holds, i hope you never forget how much you deserve good things.</p>
+        <a class="turun" href="#surat">Geser ke bawah ↓</a>
+      </div>
+    </section>
+
+    <main class="page" id="surat">
+      <h1>A Little Note for You</h1>
+      <button class="envelope" id="amplop" aria-label="Buka amplop">
+        <span class="seal" aria-hidden="true">♥</span>
+      </button>
+      <p class="hint">Open My heart</p>
+    </main>
+  </div>
+
+  <!-- LAYAR 2: Piringan hitam -->
+  <div class="layar" id="layar-musik">
+    <main class="page">
+      <h2>Think Of Me</h2>
+      <p class="hint ucapan">put on your headphones, press play, and start reading. i picked this song for you, so I hope you'll listen to them while going through my letter. no need to rush, just enjoy the music and let my words find their way to you.</p>
+      <div class="vinyl" id="piringan" role="button" tabindex="0" aria-label="Putar atau jeda musik"></div>
+      <button class="btn" data-ke="layar-surat">read my letter</button>
+    </main>
+  </div>
+
+    <!-- LAYAR 3: Surat -->
+  <div class="layar" id="layar-surat">
+    <main class="page">
+      <article class="letter">
+        <h2>To My Favorite Person,</h2>
+
+        <p>Dear Cassian,</p>
+
+        <p>Honestly, aku ga pernah benar-benar tau bagaimana cara memulai sebuah surat untuk seseorang yang punya tempat spesial seperti kamu. There are so many things I want to say, so many little feelings I want to put into words, but sometimes everything just feels too beautiful to explain.</p>
+
+        <p>First of all, I just want to say thank you. Terima kasih sudah hadir dan menjadi salah satu bagian paling menyenangkan dalam hari-hariku. It's funny how someone can come into your life and slowly become a part of your everyday thoughts. Hal-hal sederhana yang mungkin terlihat biasa saja, somehow become a little more meaningful when there's you in them.</p>
+
+        <p>I may not always be good at expressing how I feel, but please know that my appreciation for you is real. Aku menghargai setiap usaha yang kamu lakukan, setiap waktu yang kamu luangkan, dan setiap bagian dari dirimu yang kamu tunjukkan kepadaku. You don't have to be perfect to be appreciated. You can simply be yourself, and that's already more than enough.</p>
+
+        <p>Now that we're welcoming another year, I have a little wish for you. Semoga tahun ini aku bisa memperlakukanmu dengan lebih baik, membawa lebih banyak kebahagiaan, dan memberikan ketenangan di tengah hari-hari yang melelahkan. I hope every dream you're working on slowly finds its way into reality. Jangan terlalu keras sama diri sendiri, ya. You're allowed to rest, you're allowed to take your time, and you're allowed to grow at your own pace.</p>
+
+        <p>And about us, I hope we get to collect more beautiful memories together. More silly conversations, unexpected laughter, little surprises, and moments that we'll remember with a smile. I don't expect every day to be perfect, because I know life doesn't always work that way. But I do hope we can keep making the ordinary days feel a little more special.</p>
+
+        <p>So, here's to a new year, a new chapter, and countless beautiful moments waiting ahead. May life be kinder to you, may your heart always find its peace, and may you never forget how much good you deserve.</p>
+
+        <p>Happy New Year, my favorite person.</p>
+
+        <p>I'm wishing you all the happiness this world could possibly offer. And if I could make one little wish for myself, I hope I get to witness more of your happiness along the way.</p>
+
+       <p class="sign">With all my love and affection <span style="font-family:sans-serif">🤍</span></p>
+      </article>
+      <button class="btn" data-ke="layar-galeri">See our memories</button>
+    </main>
+  </div>
+
+    <!-- LAYAR 4: Galeri -->
+  <div class="layar" id="layar-galeri">
+    <main class="page">
+      <h2>us</h2>
+
+      <div class="galeri">
+        <button class="panah kiri" id="panahKiri" aria-label="Foto sebelumnya" disabled>‹</button>
+
+        <div class="jalur" id="jalurFoto">
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto1.jpeg)"></div><figcaption>u & me</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto2.jpeg)"></div><figcaption>ur ntik</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto3.jpeg)"></div><figcaption>my nteng</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto4.jpeg)"></div><figcaption>i love u</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto5.jpeg)"></div><figcaption>love</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto6.jpeg)"></div><figcaption>adore u</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto7.jpeg)"></div><figcaption>cuddle</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto8.jpeg)"></div><figcaption>my boy</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto9.jpeg)"></div><figcaption>kiss</figcaption></figure>
+          <figure class="polaroid"><div class="foto" style="background-image:url(assets/img/foto10.jpeg)"></div><figcaption>cook for me</figcaption></figure>
+        </div>
+
+        <button class="panah kanan" id="panahKanan" aria-label="Foto berikutnya">›</button>
+      </div>
+
+      <button class="btn" data-ke="layar-penutup">Next</button>
+    </main>
+  </div>
+
+  <!-- LAYAR 5: Penutup -->
+  <div class="layar" id="layar-penutup">
+    <main class="page">
+      <h2>You Alwyas...</h2>
+      <div class="cards">
+        <button class="kartu" data-emoji="🌿"><small class="tebak">tap ♡</small><strong class="isi">calm my mind</strong><em class="emo">🌿</em></button>
+        <button class="kartu" data-emoji="🏡"><small class="tebak">tap ♡</small><strong class="isi">feel like home</strong><em class="emo">🏡</em></button>
+        <button class="kartu" data-emoji="✨"><small class="tebak">tap ♡</small><strong class="isi">bring good energy</strong><em class="emo">✨</em></button>
+        <button class="kartu" data-emoji="☁️"><small class="tebak">tap ♡</small><strong class="isi">make things lighter</strong><em class="emo">☁️</em></button>
+      </div>
+      <p>Sampai di sini dulu ya, <span data-nama></span>. Terima kasih sudah membaca.</p>
+      <button class="btn" data-ke="layar-awal">Buka lagi dari awal</button>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
