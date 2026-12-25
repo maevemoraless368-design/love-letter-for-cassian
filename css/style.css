@@ -131,3 +131,9 @@ body{overflow-x:hidden}
   100%{opacity:0;transform:translate(calc(-50% + var(--dx)),-90px) scale(1)}
 }
 @media (prefers-reduced-motion:reduce){.kartu.buka .emo{opacity:1;transform:none}}
+
+/* ===== Galeri: 1,5 foto, lebih besar di HP ===== */
+.galeri{width:min(480px,96vw)}
+.polaroid{flex:0 0 calc((100% - 1rem) / 1.5)}
+.polaroid figcaption{font-size:clamp(1.1rem,5vw,1.5rem)}
+.panah{width:46px;height:46px}
